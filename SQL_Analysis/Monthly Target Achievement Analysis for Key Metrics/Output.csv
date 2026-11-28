@@ -1,0 +1,61 @@
+city_name,month,actual_trips,total_target_trips,achievement_percentage,target_status
+Chandigarh,2026-01-01,6810,7000,97.29%,"Not Achieved"
+Chandigarh,2026-02-01,7387,7000,105.53%,Achieved
+Chandigarh,2026-03-01,6569,7000,93.84%,"Not Achieved"
+Chandigarh,2026-04-01,5566,6000,92.77%,"Not Achieved"
+Chandigarh,2026-05-01,6620,6000,110.33%,Achieved
+Chandigarh,2026-06-01,6029,6000,100.48%,Achieved
+Coimbatore,2026-01-01,3651,3500,104.31%,Achieved
+Coimbatore,2026-02-01,3404,3500,97.26%,"Not Achieved"
+Coimbatore,2026-03-01,3680,3500,105.14%,Achieved
+Coimbatore,2026-04-01,3661,3500,104.60%,Achieved
+Coimbatore,2026-05-01,3550,3500,101.43%,Achieved
+Coimbatore,2026-06-01,3158,3500,90.23%,"Not Achieved"
+Indore,2026-01-01,6737,7000,96.24%,"Not Achieved"
+Indore,2026-02-01,7210,7000,103.00%,Achieved
+Indore,2026-03-01,7019,7000,100.27%,Achieved
+Indore,2026-04-01,7415,7500,98.87%,"Not Achieved"
+Indore,2026-05-01,7787,7500,103.83%,Achieved
+Indore,2026-06-01,6288,7500,83.84%,"Not Achieved"
+Jaipur,2026-01-01,14976,13000,115.20%,Achieved
+Jaipur,2026-02-01,15872,13000,122.09%,Achieved
+Jaipur,2026-03-01,13317,13000,102.44%,Achieved
+Jaipur,2026-04-01,11406,9500,120.06%,Achieved
+Jaipur,2026-05-01,11475,9500,120.79%,Achieved
+Jaipur,2026-06-01,9842,9500,103.60%,Achieved
+Kochi,2026-01-01,7344,7500,97.92%,"Not Achieved"
+Kochi,2026-02-01,7688,7500,102.51%,Achieved
+Kochi,2026-03-01,9495,7500,126.60%,Achieved
+Kochi,2026-04-01,9762,9000,108.47%,Achieved
+Kochi,2026-05-01,10014,9000,111.27%,Achieved
+Kochi,2026-06-01,6399,9000,71.10%,"Not Achieved"
+Lucknow,2026-01-01,10858,13000,83.52%,"Not Achieved"
+Lucknow,2026-02-01,12060,13000,92.77%,"Not Achieved"
+Lucknow,2026-03-01,11224,13000,86.34%,"Not Achieved"
+Lucknow,2026-04-01,10212,11000,92.84%,"Not Achieved"
+Lucknow,2026-05-01,9705,11000,88.23%,"Not Achieved"
+Lucknow,2026-06-01,10240,11000,93.09%,"Not Achieved"
+Mysore,2026-01-01,2485,2000,124.25%,Achieved
+Mysore,2026-02-01,2668,2000,133.40%,Achieved
+Mysore,2026-03-01,2633,2000,131.65%,Achieved
+Mysore,2026-04-01,2603,2500,104.12%,Achieved
+Mysore,2026-05-01,3007,2500,120.28%,Achieved
+Mysore,2026-06-01,2842,2500,113.68%,Achieved
+Surat,2026-01-01,8358,9000,92.87%,"Not Achieved"
+Surat,2026-02-01,9069,9000,100.77%,Achieved
+Surat,2026-03-01,9267,9000,102.97%,Achieved
+Surat,2026-04-01,9831,10000,98.31%,"Not Achieved"
+Surat,2026-05-01,9774,10000,97.74%,"Not Achieved"
+Surat,2026-06-01,8544,10000,85.44%,"Not Achieved"
+Vadodara,2026-01-01,4775,6000,79.58%,"Not Achieved"
+Vadodara,2026-02-01,5228,6000,87.13%,"Not Achieved"
+Vadodara,2026-03-01,5598,6000,93.30%,"Not Achieved"
+Vadodara,2026-04-01,5941,6500,91.40%,"Not Achieved"
+Vadodara,2026-05-01,5799,6500,89.22%,"Not Achieved"
+Vadodara,2026-06-01,4685,6500,72.08%,"Not Achieved"
+Visakhapatnam,2026-01-01,4468,4500,99.29%,"Not Achieved"
+Visakhapatnam,2026-02-01,4793,4500,106.51%,Achieved
+Visakhapatnam,2026-03-01,4877,4500,108.38%,Achieved
+Visakhapatnam,2026-04-01,4938,5000,98.76%,"Not Achieved"
+Visakhapatnam,2026-05-01,4812,5000,96.24%,"Not Achieved"
+Visakhapatnam,2026-06-01,4478,5000,89.56%,"Not Achieved"
